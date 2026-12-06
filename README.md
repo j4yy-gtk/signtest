@@ -1,1 +1,1 @@
-an itms link produced to install ksign or esign vis free certificates
+an itms link produced to install ksign via free certificates
