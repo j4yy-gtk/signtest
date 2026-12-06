@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Install KSign</title>
+
+    <style>
+        body {
+            background: #101010;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        button {
+            background: #5865f2;
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 10px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:active {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Install Ksign</h1>
+        <p>Tap the button below to install KSign on your iPhone.</p>
+
+        <button onclick="installKSign()">Install KSign</button>
+    </div>
+
+    <script>
+        function installKSign() {
+            window.location.href =
+            "itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/j4yy-gtk/signtest/main/manifest.plist%20ksign";
+        }
+    </script>
+</body>
+</html>
