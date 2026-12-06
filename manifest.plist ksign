@@ -12,19 +12,19 @@
                     <key>kind</key>
                     <string>software-package</string>
                     <key>url</key>
-                    <string>https://raw.githubusercontent.com/j4yy-gtk/signtest/main/ESign_1.0.ipa</string>
+                    <string>https://github.com/j4yy-gtk/signtest/releases/download/v1.5.1/KSign_1.5.1_1796566784.ipa</string>
                 </dict>
             </array>
             <key>metadata</key>
             <dict>
                 <key>bundle-identifier</key>
-                <string>cn.swing.esign</string>
+                <string>com.worksin.one</string>
                 <key>bundle-version</key>
-                <string>1.0</string>
+                <string>1.5.1</string>
                 <key>kind</key>
                 <string>software</string>
                 <key>title</key>
-                <string>ESign</string>
+                <string>KSign</string>
             </dict>
         </dict>
     </array>
